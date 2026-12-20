@@ -19,7 +19,7 @@ This means that the owner of an empty plot in Vasant Vihar pays exactly the same
 Delhi is not unusual. When we built our database of vacant land tax across 38 Indian cities, we expected to find rates that went up and down with politics, elections and budget cycles. What we found instead, in city after city, was a flat line.
 
 ![Vacant-land tax in nine cities, 2011 to 2025, showing long freezes and sudden steps](../assets/blog/vlt-frozen-rates.svg)
-*Nominal tax on a standard plot, median of core localities, 2011 to 2025. Every flat segment is a freeze confirmed from a gazette, a court finding, a committee report or the city's own calculator. Source: CEL Lab vacant land tax database.*
+*Nominal tax on a standard plot, median of core localities, 2011 to 2025. Every flat segment is a freeze confirmed from a gazette, a court finding, a committee report or the city's own calculator. Source: CityXL vacant land tax database.*
 
 ## How long is long
 

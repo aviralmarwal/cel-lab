@@ -69,7 +69,7 @@ BODY = r"""
     <div class="panel"><h3 id="barTitle">Ranked</h3><div class="sub" id="barSub"></div><div id="bars"></div></div>
   </div>
   <div class="panel detail" id="detail"><p class="muted">Click a city on the map or in the chart to see its tax formula and history.</p></div>
-  <p class="dnote">Figures are medians across the localities sampled in each city (typically 10–15, running from the centre to the edge), for a standard residential plot, in nominal rupees per square metre per year. Only confirmed figures and documented continuity estimates are shown; blanks are gaps, not zeros. Locality-level data are not published. Source: CEL Lab vacant land tax database, 2026. Map outline: @svg-maps/india (MIT).</p>
+  <p class="dnote">Figures are medians across the localities sampled in each city (typically 10–15, running from the centre to the edge), for a standard residential plot, in nominal rupees per square metre per year. Only confirmed figures and documented continuity estimates are shown; blanks are gaps, not zeros. Locality-level data are not published. Source: CityXL vacant land tax database, 2026. Map outline: @svg-maps/india (MIT).</p>
 </div></section>
 <div class="tip" id="tip"></div>
 <script>

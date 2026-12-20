@@ -1,8 +1,8 @@
-# CEL Lab site content. Edit this file, then run build.py.
+# CityXL site content. Edit this file, then run build.py.
 
 LAB = {
-    "short": "CEL Lab",
-    "name": "City Experimentation and Learning Lab",
+    "short": "CityXL",
+    "name": "City eXperimentation and Learning Lab",
     "dept": "Department of Humanities & Social Sciences",
     "inst": "IIT Roorkee",
     "address": "Department of Humanities & Social Sciences, Indian Institute of Technology Roorkee, Roorkee 247667, Uttarakhand, India",
@@ -12,7 +12,7 @@ LAB = {
     "form_endpoint": "https://api.web3forms.com/submit",  # form backend; empty = email-client fallback
     "form_access_key": "fce0812b-949e-4f23-8aa5-bb751459a329",   # Web3Forms access key (from web3forms.com)
     "description": (
-        "CEL Lab is an urban economics and policy research group at IIT Roorkee. "
+        "CityXL is an urban economics and policy research group at IIT Roorkee. "
         "We treat cities as places to experiment and learn: building empirical evidence on "
         "urban growth, land, housing, infrastructure and local governance, and working with "
         "city governments to test what actually improves urban outcomes."
@@ -299,13 +299,13 @@ CONFERENCES = [  # conferences attended, newest first
 
 NEWS = [  # short dated items for the timeline and the home-page strip, newest first
     {"date": "2026-06", "date_text": "June 2026", "text": "Aviral attends the RSA Annual Conference in Sweden, funded by IIT Roorkee.", "link": "events.html"},
-    {"date": "2025-12", "date_text": "December 2025", "text": "CEL Lab hosts the seminar \u201cMapping New Directions in Urbanisation\u201d with Arup Mitra (SAU) and Prafulla Parlewar (SPA Delhi), supported by the Urban Studies Foundation.", "link": "events.html"},
+    {"date": "2025-12", "date_text": "December 2025", "text": "CityXL hosts the seminar \u201cMapping New Directions in Urbanisation\u201d with Arup Mitra (SAU) and Prafulla Parlewar (SPA Delhi), supported by the Urban Studies Foundation.", "link": "events.html"},
     {"date": "2025-12", "date_text": "December 2025", "text": "Participation in the Conference on Cities and Urban Planning in Ancient India, IIT Indore.", "link": "events.html"},
     {"date": "2025-09", "date_text": "September 2025", "text": "New SRIC-funded project on neighbourhood accessibility and gentrification begins.", "link": "projects.html"},
     {"date": "2025-07", "date_text": "July 2025", "text": "Ankita Dey joins the lab as a PhD scholar, working on urban land use policy.", "link": "people.html"},
     {"date": "2025-05", "date_text": "May 2025", "text": "Work begins on the assessment of financial resources of PRIs and ULBs in Uttarakhand.", "link": "projects.html"},
     {"date": "2025-01", "date_text": "January 2025", "text": "Nikhil Mishra joins the lab as a PhD scholar, working on firm agglomeration and urbanisation.", "link": "people.html"},
-    {"date": "2024-11", "date_text": "November 2024", "text": "CEL Lab is set up at the Department of Humanities & Social Sciences, IIT Roorkee.", "link": "index.html"},
+    {"date": "2024-11", "date_text": "November 2024", "text": "CityXL is set up at the Department of Humanities & Social Sciences, IIT Roorkee.", "link": "index.html"},
 ]
 
 TEACHING = [
@@ -360,7 +360,7 @@ PEOPLE = {
         "role": "Principal Investigator · Assistant Professor",
         "degree": "PhD (Cambridge)",
         "bio": (
-            "Aviral leads CEL Lab at the Department of Humanities & Social Sciences, IIT Roorkee. His research "
+            "Aviral leads CityXL at the Department of Humanities & Social Sciences, IIT Roorkee. His research "
             "models urban form, land use and accessibility in Indian cities using geosimulation tools — GIS, "
             "agent-based models and neural networks — and examines how land and tax policy shape urban growth. "
             "He holds a PhD in Land Economy from the University of Cambridge."

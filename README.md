@@ -1,6 +1,6 @@
-# CEL Lab website
+# CityXL website
 
-Source for https://cityxl.in — City Experimentation and Learning Lab, IIT Roorkee.
+Source for https://cityxl.in — City eXperimentation and Learning Lab, IIT Roorkee.
 
 - `data.py` — all site content (lab description, research themes, projects, people, publications, events, opportunities). Edit this.
 - `build.py` — generates the static site into `docs/` from `data.py`. Run `python3 build.py` after editing.

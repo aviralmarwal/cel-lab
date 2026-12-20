@@ -29,7 +29,7 @@ We computed it for every district with at least six towns in the Census of 2011,
 The national median b is 1.22, a touch more top-heavy than a textbook Zipf distribution, and about a fifth of districts sit between 0.9 and 1.1, close to the law. The interesting part is the tails.
 
 ![Fitted rank-size lines for six districts](../assets/blog/zipf-fingerprints.svg)
-*Fitted rank–size lines for the towns in six districts, with the largest town set to 100. The steeper the line, the more the largest town dominates. Source: CEL Lab, from SHRUG / Census 2011.*
+*Fitted rank–size lines for the towns in six districts, with the largest town set to 100. The steeper the line, the more the largest town dominates. Source: CityXL, from SHRUG / Census 2011.*
 
 At one end is **Gaya**, in Bihar, with the highest b in the country at 2.76. Gaya has six census towns; the city of Gaya is the only one of consequence and the rest are small. **Kanpur Nagar** (2.26) and **Bangalore** district (2.17) are the same shape at a larger scale: one metropolis, surrounded by towns that are tiny by comparison. Fifteen districts have a b above 2. Six of them are in Bihar and Uttar Pradesh, and the list also includes metropolitan districts such as Ahmedabad and Ghaziabad, where one city has outgrown everything around it.
 
@@ -47,7 +47,7 @@ Put the districts on a map and the pattern is not random.
 The south is teal and the north and west are orange. Grouped by state, the same thing in numbers:
 
 ![Zipf exponent b for districts, grouped by state](../assets/blog/zipf-by-state.svg)
-*One dot per district; the dark bar is the state median. States with at least five districts. Source: CEL Lab, from SHRUG / Census 2011.*
+*One dot per district; the dark bar is the state median. States with at least five districts. Source: CityXL, from SHRUG / Census 2011.*
 
 The states with the most top-heavy districts are **Bihar** (median b of 1.59), **Haryana** (1.53) and **Gujarat** (1.52), followed by Andhra Pradesh, Odisha and Punjab around 1.4. The flattest are **Kerala** (0.66) and **Tamil Nadu** (0.94), with nothing else close. Uttar Pradesh, Madhya Pradesh, West Bengal and the north-east sit in the middle, near 1.1 to 1.2, but with wide spreads: Uttar Pradesh's 66 districts run all the way from Kaushambi at 0.47 to Kanpur Nagar at 2.26.
 

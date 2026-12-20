@@ -23,7 +23,7 @@ Land values in Indian cities fall with distance from the centre, usually steeply
 The question is how much of that gradient the tax picks up. We measured it for every city in our database as the ratio between the tax on a standard plot in a typical core locality and the tax on the same plot in a typical peripheral locality, using the median of several localities on each side so that one unusual street does not drive the result.
 
 ![Core-to-periphery ratio of vacant land tax across 36 Indian cities, 2025](../assets/blog/vlt-core-periphery-ratio.svg)
-*Ratio of tax per square metre, core localities to periphery localities (medians), 2025. Bareilly is omitted because it exempts vacant land. Source: CEL Lab vacant land tax database.*
+*Ratio of tax per square metre, core localities to periphery localities (medians), 2025. Bareilly is omitted because it exempts vacant land. Source: CityXL vacant land tax database.*
 
 The answer ranges from more than nine to less than one.
 

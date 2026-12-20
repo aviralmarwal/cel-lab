@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the CEL Lab static site into ./docs (served by GitHub Pages) from data.py. Run: python3 build.py"""
+"""Builds the CityXL static site into ./docs (served by GitHub Pages) from data.py. Run: python3 build.py"""
 import os, shutil, html, math, random, re, glob, datetime
 import markdown
 import dashboard_vlt, dashboard_zipf
@@ -548,7 +548,7 @@ def page(title, body, active, depth=0, desc=None, image=None):
     root = "../" * depth
     desc = desc or LAB["description"][:155]
     links = "".join(f'<li><a href="{root}{href}"{" class=\"active\"" if href == active else ""}>{lab}</a></li>' for href, lab in NAV)
-    brand = (f'<a class="brand" href="{root}index.html"><span class="mono"><span class="c">C</span><span class="e">E</span><span class="l">L</span></span>'
+    brand = (f'<a class="brand" href="{root}index.html"><span class="mono"><span class="c">C</span><span class="e">X</span><span class="l">L</span></span>'
              f'<span class="brand-text"><strong>{LAB["short"]}</strong>{LAB["inst"]}</span></a>')
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -577,7 +577,7 @@ def page(title, body, active, depth=0, desc=None, image=None):
 {body}
 </main>
 <footer><div class="wrap">
-  <div><span class="mono"><span class="c">C</span><span class="e">E</span><span class="l">L</span></span></div>
+  <div><span class="mono"><span class="c">C</span><span class="e">X</span><span class="l">L</span></span></div>
   <div>{LAB["name"]} · {LAB["inst"]}</div>
   <div>© {LAB["year"]} {LAB["short"]}</div>
 </div></footer>
@@ -798,7 +798,7 @@ def build_projects():
     body = f"""
 <section class="page-head"><div class="wrap"><div>
   <div class="eyebrow">Projects</div><h1>Funded and partnered research</h1>
-  <p>Projects led or co-led by CEL Lab, working with state and city governments and partner institutions on evidence they can act on.</p>
+  <p>Projects led or co-led by CityXL, working with state and city governments and partner institutions on evidence they can act on.</p>
 </div></div></section>
 <section class="block"><div class="wrap">{project_timeline(PROJECTS)}{blocks}</div></section>
 """
@@ -857,7 +857,7 @@ def build_publications():
     body = f"""
 <section class="page-head"><div class="wrap"><div>
   <div class="eyebrow">Publications</div><h1>Papers, working papers and cases</h1>
-  <p>Research output from CEL Lab and its members. Titles link to the publisher's page where available.</p>
+  <p>Research output from CityXL and its members. Titles link to the publisher's page where available.</p>
 </div></div></section>
 <section class="block"><div class="wrap">{groups}</div></section>
 """
@@ -894,7 +894,7 @@ def build_contact():
     <div class="fg"><label for="f-msg">Your query</label><textarea id="f-msg" name="message" required></textarea></div>
     {('<input type="hidden" name="access_key" value="' + e(LAB["form_access_key"]) + '">') if LAB.get("form_access_key") else ""}
     <input type="hidden" name="subject" value="New enquiry via cityxl.in contact form">
-    <input type="hidden" name="from_name" value="CEL Lab website">
+    <input type="hidden" name="from_name" value="CityXL website">
     <input type="hidden" name="redirect" id="f-redirect" value="">
     <input type="checkbox" class="hp" name="botcheck" tabindex="-1" autocomplete="off">
     <button class="btn primary" type="submit" id="f-send">Send message</button>
@@ -916,7 +916,7 @@ def build_contact():
     if(!endpoint){{
       var NL=String.fromCharCode(10);
       var body='Name: '+d.get('name')+NL+'Email: '+d.get('email')+NL+'Organisation: '+(d.get('organisation')||'-')+NL+'Enquiry type: '+d.get('enquiry_type')+NL+NL+d.get('message');
-      window.location.href='mailto:'+to+'?subject='+encodeURIComponent('[CEL Lab] '+d.get('enquiry_type')+' - '+d.get('name'))+'&body='+encodeURIComponent(body);
+      window.location.href='mailto:'+to+'?subject='+encodeURIComponent('[CityXL] '+d.get('enquiry_type')+' - '+d.get('name'))+'&body='+encodeURIComponent(body);
       st.className='fmsg ok';st.textContent='Your email app should open with the message filled in. If it does not, write to '+to+'.';return;
     }}
     btn.disabled=true;st.className='fmsg';st.textContent='Sending…';
@@ -1109,7 +1109,7 @@ def build_opportunities():
     body = f"""
 <section class="page-head"><div class="wrap"><div>
   <div class="eyebrow">Join us</div><h1>Opportunities</h1>
-  <p>PhD positions, research fellowships and internships at CEL Lab.</p>
+  <p>PhD positions, research fellowships and internships at CityXL.</p>
 </div></div></section>
 <section class="block"><div class="wrap">
   <div class="eyebrow" style="margin-bottom:14px">Current openings</div>

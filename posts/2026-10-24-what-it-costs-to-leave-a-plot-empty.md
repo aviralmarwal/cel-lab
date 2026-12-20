@@ -19,7 +19,7 @@ In Mumbai, in a typical core locality, the answer is **a little over ₹82,000**
 That is a spread of **several hundred times** for the same thing in the same country. Land prices do not explain it. Land in Vesu is expensive by any standard except south Mumbai's, and the gap between the two is nowhere near four hundred times. Most of the difference is design.
 
 ![Annual vacant-land tax on a standard plot across 37 Indian cities, 2025](../assets/blog/vlt-38-cities-2025.svg)
-*Median of core localities in each city, 2025, in rupees per square metre per year. Varanasi is omitted for want of a verified 2025 rate. Source: CEL Lab vacant land tax database.*
+*Median of core localities in each city, 2025, in rupees per square metre per year. Varanasi is omitted for want of a verified 2025 rate. Source: CityXL vacant land tax database.*
 
 ## Where the numbers come from
 
