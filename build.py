@@ -561,7 +561,9 @@ def page(title, body, active, depth=0, desc=None, image=None):
 <meta property="og:title" content="{e(title)} · {LAB["short"]}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="website">
-{f'<meta property="og:image" content="https://{LAB["domain"]}/{image}">' if image else ""}
+<meta property="og:site_name" content="{LAB["short"]}">
+<meta property="og:image" content="https://{LAB["domain"]}/{image or "assets/og-default.png"}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1121,7 +1123,31 @@ def build_opportunities():
 """
     return page("Opportunities", body, "opportunities.html")
 
-FAVICON = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="{PAL["navy"]}"/><text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#fff">C</text></svg>'
+FAVICON = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="{PAL["navy"]}"/><text x="32" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#fff">CXL</text></svg>'
+
+def build_404():
+    body = """<section class="hero"><div class="wrap"><div>
+  <div class="eyebrow">Page not found</div>
+  <h1>That page isn't here</h1>
+  <p>The address may have changed, or the link may be mistyped. Try one of these instead.</p>
+  <p><a href="/">Home</a> · <a href="/research.html">Research</a> · <a href="/blog.html">Blog</a> · <a href="/data.html">Data</a> · <a href="/contact.html">Contact</a></p>
+</div></div></section>
+"""
+    h = page("Page not found", body, "").replace('href="./"', 'href="/"')
+    # a 404 can be served from any path, so make every local link root-absolute
+    return re.sub(r'(href|src)="(?!https?:|//|/|#|mailto:)', r'\1="/', h)
+
+def build_sitemap():
+    today = datetime.date.today().isoformat()
+    urls = []
+    for dp, _, fs in os.walk(OUT):
+        for f in fs:
+            if not f.endswith(".html") or f == "404.html": continue
+            rel = os.path.relpath(os.path.join(dp, f), OUT).replace(os.sep, "/")
+            urls.append("" if rel == "index.html" else rel)
+    urls.sort()
+    items = "".join(f"<url><loc>https://{LAB['domain']}/{u}</loc><lastmod>{today}</lastmod></url>" for u in urls)
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + items + "</urlset>\n"
 
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
@@ -1139,6 +1165,9 @@ def main():
     w("data.html", build_data_index()); w("data/vlt-dashboard.html", build_vlt_dashboard()); w("data/district-hierarchy.html", build_zipf_explorer())
     posts = load_posts(); w("blog.html", build_blog(posts))
     for p in posts: w(f"blog/{p['slug']}.html", build_post(p, posts))
+    w("404.html", build_404())
+    w("sitemap.xml", build_sitemap())
+    w("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: https://{LAB['domain']}/sitemap.xml\n")
     if LAB.get("cname_live"): w("CNAME", LAB["domain"] + "\n")  # only once DNS for the domain points at GitHub
     print("built", sum(len(f) for _, _, f in os.walk(OUT)), "files in", OUT)
 
