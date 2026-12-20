@@ -7,8 +7,8 @@ LAB = {
     "inst": "IIT Roorkee",
     "address": "Department of Humanities & Social Sciences, Indian Institute of Technology Roorkee, Roorkee 247667, Uttarakhand, India",
     "email": "aviral.marwal@hs.iitr.ac.in",
-    "domain": "cel-lab.in",
-    "cname_live": False,
+    "domain": "cityxl.in",
+    "cname_live": True,
     "form_endpoint": "https://api.web3forms.com/submit",  # form backend; empty = email-client fallback
     "form_access_key": "fce0812b-949e-4f23-8aa5-bb751459a329",   # Web3Forms access key (from web3forms.com)
     "description": (

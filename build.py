@@ -893,7 +893,7 @@ def build_contact():
     </div>
     <div class="fg"><label for="f-msg">Your query</label><textarea id="f-msg" name="message" required></textarea></div>
     {('<input type="hidden" name="access_key" value="' + e(LAB["form_access_key"]) + '">') if LAB.get("form_access_key") else ""}
-    <input type="hidden" name="subject" value="New enquiry via cel-lab.in contact form">
+    <input type="hidden" name="subject" value="New enquiry via cityxl.in contact form">
     <input type="hidden" name="from_name" value="CEL Lab website">
     <input type="hidden" name="redirect" id="f-redirect" value="">
     <input type="checkbox" class="hp" name="botcheck" tabindex="-1" autocomplete="off">
