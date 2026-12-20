@@ -547,8 +547,9 @@ NAV = [("index.html", "Home"), ("research.html", "Research"), ("projects.html", 
 def page(title, body, active, depth=0, desc=None, image=None):
     root = "../" * depth
     desc = desc or LAB["description"][:155]
-    links = "".join(f'<li><a href="{root}{href}"{" class=\"active\"" if href == active else ""}>{lab}</a></li>' for href, lab in NAV)
-    brand = (f'<a class="brand" href="{root}index.html"><span class="mono"><span class="c">C</span><span class="e">X</span><span class="l">L</span></span>'
+    home = root or "./"
+    links = "".join(f'<li><a href="{home if href == "index.html" else root + href}"{" class=\"active\"" if href == active else ""}>{lab}</a></li>' for href, lab in NAV)
+    brand = (f'<a class="brand" href="{home}"><span class="mono"><span class="c">C</span><span class="e">X</span><span class="l">L</span></span>'
              f'<span class="brand-text"><strong>{LAB["short"]}</strong>{LAB["inst"]}</span></a>')
     return f"""<!DOCTYPE html>
 <html lang="en">
