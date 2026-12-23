@@ -155,6 +155,7 @@ PROJECTS = [
     {
         "title": "Taxing Vacant Land: A Pan-India Panel Study of Property Tax Discounts and Urban Sprawl in Metropolitan and Tier-2 Cities",
         "role": "PI", "status": "ongoing", "start": "", "end": "",  # dates to confirm
+        "funder": "Indian Council of Social Science Research (ICSSR), provisional award",
         "summary": (
             "Builds a multi-city, multi-year panel of property-tax rules and rates across Indian metropolitan and "
             "tier-2 cities to examine how concessions on vacant land affect land holding, development timing and "
@@ -298,6 +299,7 @@ CONFERENCES = [  # conferences attended, newest first
 ]
 
 NEWS = [  # short dated items for the timeline and the home-page strip, newest first
+    {"date": "2026-12", "date_text": "December 2026", "text": "Aviral is awarded an ICSSR research project, \u201cTaxing Vacant Land: A Pan-India Panel Study of Property Tax Discounts and Urban Sprawl in Metropolitan and Tier-2 Cities\u201d (provisional award, 12 months).", "link": "projects.html"},
     {"date": "2026-06", "date_text": "June 2026", "text": "Aviral attends the RSA Annual Conference in Sweden, funded by IIT Roorkee.", "link": "events.html"},
     {"date": "2025-12", "date_text": "December 2025", "text": "CityXL hosts the seminar \u201cMapping New Directions in Urbanisation\u201d with Arup Mitra (SAU) and Prafulla Parlewar (SPA Delhi), supported by the Urban Studies Foundation.", "link": "events.html"},
     {"date": "2025-12", "date_text": "December 2025", "text": "Participation in the Conference on Cities and Urban Planning in Ancient India, IIT Indore.", "link": "events.html"},
