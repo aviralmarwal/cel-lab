@@ -141,6 +141,17 @@ THEMES = [
 
 PROJECTS = [
     {
+        "title": "Taxing Vacant Land: A Pan-India Panel Study of Property Tax Discounts and Urban Sprawl in Metropolitan and Tier-2 Cities",
+        "role": "PI", "status": "ongoing", "start": "", "end": "",  # dates to confirm
+        "funder": "Indian Council of Social Science Research (ICSSR), provisional award",
+        "summary": (
+            "Builds a multi-city, multi-year panel of property-tax rules and rates across Indian metropolitan and "
+            "tier-2 cities to examine how concessions on vacant land affect land holding, development timing and "
+            "the outward spread of cities."
+        ),
+        "themes": ["municipal-finance-property-tax", "land-use-optimisation"],
+    },
+    {
         "title": "Assessment of Financial Resources of Local Self-Governing Institutions (PRIs and ULBs) in Uttarakhand",
         "role": "Co-PI", "status": "ongoing", "start": "2025-05", "end": "",
         "funder": "SETU Aayog, Government of Uttarakhand",
@@ -151,17 +162,6 @@ PROJECTS = [
             "options for strengthening local finances."
         ),
         "themes": ["municipal-finance-property-tax"],
-    },
-    {
-        "title": "Taxing Vacant Land: A Pan-India Panel Study of Property Tax Discounts and Urban Sprawl in Metropolitan and Tier-2 Cities",
-        "role": "PI", "status": "ongoing", "start": "", "end": "",  # dates to confirm
-        "funder": "Indian Council of Social Science Research (ICSSR), provisional award",
-        "summary": (
-            "Builds a multi-city, multi-year panel of property-tax rules and rates across Indian metropolitan and "
-            "tier-2 cities to examine how concessions on vacant land affect land holding, development timing and "
-            "the outward spread of cities."
-        ),
-        "themes": ["municipal-finance-property-tax", "land-use-optimisation"],
     },
     {
         "title": "Property Tax, Land Records and Urban Growth in Nagar Nigam Roorkee: A Plot-Level Assessment and Policy Options",
