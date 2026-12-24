@@ -668,7 +668,7 @@ def build_index():
 </div></section>
 
 <section class="strip"><div class="wrap">
-  <div class="strip-head"><span class="eyebrow">Seven research themes</span><a class="more" href="research.html">About our research →</a></div>
+  <div class="strip-head"><span class="eyebrow">Research themes</span><a class="more" href="research.html">About our research →</a></div>
   <div class="tiles">{tiles}</div>
 </div></section>
 
@@ -699,8 +699,8 @@ def build_research():
                        f'<div class="ongoing" style="margin-top:0">{items}</div></div></section>')
     body = f"""
 <section class="page-head"><div class="wrap"><div>
-  <div class="eyebrow">Research</div><h1>Seven questions about Indian cities</h1>
-  <p>Our work is organised around seven themes. Each page describes what the theme is about, the issues we tackle, and the projects and publications that sit under it.</p>
+  <div class="eyebrow">Research</div><h1>Questions about Indian cities</h1>
+  <p>Our work is organised around a set of themes. Each page describes what the theme is about, the issues we tackle, and the projects and publications that sit under it.</p>
 </div></div></section>
 <section class="block"><div class="wrap"><div class="grid themes">{themes}</div></div></section>
 {ongoing_sec}
