@@ -38,7 +38,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--ink);line-heigh
 .brand-text strong{display:block;color:var(--ink);font-family:var(--serif);font-weight:400;font-size:23px;letter-spacing:0;text-transform:none;line-height:1.05}
 .bt-sub{display:block;font-size:10px;color:var(--ink);letter-spacing:.07em;white-space:nowrap}
 @media(max-width:1270px){.bt-sub{display:none}}
-.lab-name{font-family:var(--serif);font-size:clamp(26px,3.4vw,42px);line-height:1.15;color:var(--navy);margin-bottom:6px}
+.lab-name{font-family:var(--serif);font-size:clamp(26px,3.4vw,42px);line-height:1.15;color:var(--navy);margin-bottom:18px}
 .lab-name b{font-weight:400;color:var(--teal)}
 .lab-inst{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
 .links{display:flex;gap:17px;list-style:none;white-space:nowrap}
