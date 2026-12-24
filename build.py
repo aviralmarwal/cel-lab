@@ -48,11 +48,11 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--ink);line-heigh
 .mono{font-family:var(--serif);font-size:30px;letter-spacing:-2px;line-height:1}
 .mono .c{color:var(--teal)}.mono .e{color:var(--navy)}.mono .l{color:var(--amber)}
 .brand-text{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.35}
-.brand-text strong{display:block;color:var(--ink);font-family:var(--serif);font-weight:400;font-size:23px;letter-spacing:0;text-transform:none;line-height:1.05}
-.bt-sub{display:block;font-size:10px;color:var(--ink);letter-spacing:.07em;white-space:nowrap}
-@media(max-width:1270px){.bt-sub{white-space:normal;max-width:160px;line-height:1.25;font-size:9.5px}}
-@media(max-width:1000px){.bt-sub{max-width:230px}}
-@media(max-width:420px){.bt-sub{max-width:170px;font-size:9px}}
+.brand-name{font-family:var(--serif);font-size:19px;line-height:1.15;color:var(--ink);letter-spacing:0;max-width:250px}
+.brand-name b{font-weight:400;color:var(--teal)}
+@media(min-width:1400px){.brand-name{max-width:none;font-size:21px}.brand-name .nb{white-space:nowrap}}
+@media(max-width:1000px){.brand-name{font-size:18px;max-width:230px}}
+@media(max-width:420px){.brand-name{font-size:16px;max-width:190px}}
 .lab-name{font-family:var(--serif);font-size:clamp(26px,3.4vw,42px);line-height:1.15;color:var(--navy);margin-bottom:18px}
 .lab-name b{font-weight:400;color:var(--teal)}
 .lab-inst{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
@@ -557,7 +557,7 @@ def page(title, body, active, depth=0, desc=None, image=None):
     home = root or "./"
     links = "".join(f'<li><a href="{home if href == "index.html" else root + href}"{" class=\"active\"" if href == active else ""}>{lab}</a></li>' for href, lab in NAV)
     brand = (f'<a class="brand" href="{home}"><span class="mono"><span class="c">C</span><span class="e">X</span><span class="l">L</span></span>'
-             f'<span class="brand-text"><strong>{LAB["short"]}</strong><span class="bt-sub">{e(LAB["name"])}</span></span></a>')
+             f'<span class="brand-name">City e<b>X</b>perimentation <span class="nb">and Learning Lab</span></span></a>')
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -657,7 +657,6 @@ def build_index():
     body = f"""
 <section class="hero"><div class="wrap">
   <div>
-    <div class="lab-name">City e<b>X</b>perimentation and Learning Lab</div>
     <h1>Cities as places to <em>experiment</em> and <em>learn</em></h1>
     <p>{e(LAB["description"])}</p>
     <div class="hero-actions"><a class="btn primary" href="research.html">Research themes</a><a class="btn" href="people.html">Meet the team</a></div>
