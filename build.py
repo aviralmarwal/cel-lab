@@ -42,17 +42,17 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--ink);line-heigh
 
 /* nav */
 .nav{position:sticky;top:0;z-index:50;background:rgba(247,244,238,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
 .brand{display:flex;align-items:center;gap:12px;color:var(--ink)}
 .brand:hover{text-decoration:none}
-.mono{font-family:var(--serif);font-size:30px;letter-spacing:-2px;line-height:1}
+.mono{font-family:var(--serif);font-size:34px;letter-spacing:-2px;line-height:1}
 .mono .c{color:var(--teal)}.mono .e{color:var(--navy)}.mono .l{color:var(--amber)}
 .brand-text{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.35}
-.brand-name{font-family:var(--serif);font-size:19px;line-height:1.15;color:var(--ink);letter-spacing:0;max-width:250px}
+.brand-name{font-family:var(--serif);font-size:25px;line-height:1.12;color:var(--ink);letter-spacing:0;max-width:300px}
 .brand-name b{font-weight:400;color:var(--teal)}
-@media(min-width:1400px){.brand-name{max-width:none;font-size:21px}.brand-name .nb{white-space:nowrap}}
-@media(max-width:1000px){.brand-name{font-size:18px;max-width:230px}}
-@media(max-width:420px){.brand-name{font-size:16px;max-width:190px}}
+@media(max-width:1270px){.brand-name{font-size:21px;max-width:235px}}
+@media(max-width:1100px){.brand-name{font-size:21px;max-width:260px}}
+@media(max-width:480px){.brand-name{font-size:18px;max-width:210px}}
 .lab-name{font-family:var(--serif);font-size:clamp(26px,3.4vw,42px);line-height:1.15;color:var(--navy);margin-bottom:18px}
 .lab-name b{font-weight:400;color:var(--teal)}
 .lab-inst{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
@@ -61,8 +61,8 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--ink);line-heigh
 .links a:hover{color:var(--teal);text-decoration:none}
 .links a.active{color:var(--navy);border-color:var(--amber)}
 .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:2px;padding:8px 10px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);cursor:pointer}
-@media(max-width:1000px){
-  .links{display:none;position:absolute;left:0;right:0;top:68px;background:var(--cream);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 20px 16px}
+@media(max-width:1100px){
+  .links{display:none;position:absolute;left:0;right:0;top:78px;background:var(--cream);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 20px 16px}
   .links.open{display:flex}
   .links a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
   .links a.active{border-color:var(--amber)}
@@ -563,7 +563,7 @@ def page(title, body, active, depth=0, desc=None, image=None):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)} · {LAB["short"]}, {LAB["inst"]}</title>
+<title>{e(title)} · {LAB["short"]}</title>
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)} · {LAB["short"]}">
 <meta property="og:description" content="{e(desc)}">
