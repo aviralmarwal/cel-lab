@@ -656,8 +656,6 @@ def build_index():
     body = f"""
 <section class="hero"><div class="wrap">
   <div>
-    <div class="lab-name">City e<b>X</b>perimentation and Learning Lab</div>
-    <div class="lab-inst">{e(LAB["inst"])}</div>
     <h1>Cities as places to <em>experiment</em> and <em>learn</em></h1>
     <p>{e(LAB["description"])}</p>
     <div class="hero-actions"><a class="btn primary" href="research.html">Research themes</a><a class="btn" href="people.html">Meet the team</a></div>
