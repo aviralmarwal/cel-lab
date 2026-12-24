@@ -50,8 +50,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;color:var(--ink);line-heigh
 .brand-text{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.35}
 .brand-text strong{display:block;color:var(--ink);font-family:var(--serif);font-weight:400;font-size:23px;letter-spacing:0;text-transform:none;line-height:1.05}
 .bt-sub{display:block;font-size:10px;color:var(--ink);letter-spacing:.07em;white-space:nowrap}
-.bt-inst{display:none}
-@media(max-width:1270px){.bt-sub{display:none}.bt-inst{display:block}}
+@media(max-width:1270px){.bt-sub{display:none}}
 .lab-name{font-family:var(--serif);font-size:clamp(26px,3.4vw,42px);line-height:1.15;color:var(--navy);margin-bottom:6px}
 .lab-name b{font-weight:400;color:var(--teal)}
 .lab-inst{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
@@ -556,7 +555,7 @@ def page(title, body, active, depth=0, desc=None, image=None):
     home = root or "./"
     links = "".join(f'<li><a href="{home if href == "index.html" else root + href}"{" class=\"active\"" if href == active else ""}>{lab}</a></li>' for href, lab in NAV)
     brand = (f'<a class="brand" href="{home}"><span class="mono"><span class="c">C</span><span class="e">X</span><span class="l">L</span></span>'
-             f'<span class="brand-text"><strong>{LAB["short"]}</strong><span class="bt-sub">{e(LAB["name"])}</span><span class="bt-inst">{LAB["inst"]}</span></span></a>')
+             f'<span class="brand-text"><strong>{LAB["short"]}</strong><span class="bt-sub">{e(LAB["name"])}</span></span></a>')
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
