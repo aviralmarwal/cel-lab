@@ -526,20 +526,32 @@ THUMBS = {
 }
 
 def hero_art():
-    # network of city nodes over faint grid
-    b = []
-    for x in range(0, 320, 20): b.append(f'<line x1="{x}" y1="0" x2="{x}" y2="320" stroke="{PAL["mist"]}" stroke-width="1"/>')
-    for y in range(0, 320, 20): b.append(f'<line x1="0" y1="{y}" x2="320" y2="{y}" stroke="{PAL["mist"]}" stroke-width="1"/>')
-    nodes = [(160, 50, 14, PAL["amber"]), (70, 130, 11, PAL["navy"]), (260, 120, 11, PAL["navy"]), (160, 170, 18, PAL["teal"]),
-             (110, 260, 10, PAL["navy"]), (230, 255, 10, PAL["navy"]), (40, 230, 7, PAL["i"]), (290, 215, 7, PAL["i"])]
-    edges = [(0, 1), (0, 2), (0, 3), (1, 3), (2, 3), (3, 4), (3, 5), (1, 4), (2, 5), (4, 6), (5, 7), (1, 6), (2, 7)]
-    for i, j in edges:
-        a, c = nodes[i], nodes[j]
-        b.append(f'<line x1="{a[0]}" y1="{a[1]}" x2="{c[0]}" y2="{c[1]}" stroke="{PAL["navy"]}" stroke-width="1.6" opacity=".45"/>')
-    for x, y, r, col in nodes:
-        b.append(f'<circle cx="{x}" cy="{y}" r="{r+6}" fill="{col}" opacity=".12"/>')
-        b.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{col}"/>')
-    return svg_wrap("".join(b), 320, 320, "none").replace('<rect width="320" height="320" fill="none"/>', "")
+    # city blocks shaded by land value (dark centre, pale edge), amber core, dashed distance rings,
+    # teal-outlined pilot blocks, and a rank-size strip underneath
+    b = []; n = 11; sz = 22; gap = 3; ox = (320 - n * sz) / 2; oy = 8
+    rnd = random.Random(4)
+    cx = ox + n * sz / 2; cy = oy + n * sz / 2
+    pilots = {(3, 3), (4, 3), (7, 2), (7, 3), (8, 7), (2, 7), (3, 7)}
+    mix = lambda a, b_, t: int(a + (b_ - a) * t)
+    m = (0xe6, 0xe0, 0xd6); nv = (0x1a, 0x3a, 0x5c)
+    for r in range(n):
+        for c in range(n):
+            d = math.hypot(c - 5, r - 5) / 7.4
+            v = min(1, max(0, max(0, 1 - d) + rnd.uniform(-.1, .1)))
+            col = "#%02x%02x%02x" % tuple(mix(m[i], nv[i], v) for i in range(3))
+            if (c, r) == (5, 5): col = PAL["amber"]
+            b.append(f'<rect x="{ox + c * sz:.1f}" y="{oy + r * sz:.1f}" width="{sz - gap}" height="{sz - gap}" rx="3" fill="{col}"/>')
+    for rad in (44, 88, 126):
+        b.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rad}" fill="none" stroke="#1a2433" stroke-width="1.1" stroke-dasharray="3 5" opacity=".45"/>')
+    for c, r in pilots:
+        b.append(f'<rect x="{ox + c * sz - 1.5:.1f}" y="{oy + r * sz - 1.5:.1f}" width="{sz - gap + 3}" height="{sz - gap + 3}" rx="4" fill="none" stroke="{PAL["teal"]}" stroke-width="2.8"/>')
+    base = 312
+    for k in range(n):
+        h = 52 / (k + 1) ** 0.85
+        col = PAL["amber"] if k == 0 else (PAL["teal"] if k < 3 else PAL["navy"])
+        b.append(f'<rect x="{ox + k * sz:.1f}" y="{base - h:.1f}" width="{sz - gap}" height="{h:.1f}" rx="2" fill="{col}" opacity="{1 if k < 3 else .5}"/>')
+    b.append(f'<line x1="{ox}" y1="{base}" x2="{ox + n * sz - gap}" y2="{base}" stroke="#1a2433" stroke-width="1.2"/>')
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-hidden="true">{"".join(b)}</svg>'
 
 def avatar_bg(seed):
     rnd = random.Random(seed); b = []
